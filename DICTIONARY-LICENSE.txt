@@ -60,3 +60,5 @@ The executable program and a hunspell dictionary are considered as seperate
 works, therefore their licenses do not need to be compatible. See
 https://lwn.net/Articles/481386/ and
 https://bz.apache.org/ooo/show_bug.cgi?id=65039#c16 for details.
+
+Word-frequency filtering used wordfreq (Robyn Speer), data under CC BY-SA 4.0.
